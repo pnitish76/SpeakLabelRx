@@ -1,0 +1,30 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="40dp"
+    android:height="40dp"
+    android:viewportWidth="40"
+    android:viewportHeight="40">
+    <!-- Mic capsule body -->
+    <path
+        android:fillColor="#0284C7"
+        android:pathData="M20,6 C17.24,6 15,8.24 15,11 V21 C15,23.76 17.24,26 20,26 C22.76,26 25,23.76 25,21 V11 C25,8.24 22.76,6 20,6 Z" />
+    <!-- Mic cradle arc -->
+    <path
+        android:strokeColor="#0284C7"
+        android:strokeWidth="2.8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="#00000000"
+        android:pathData="M10,19 C10,25.2 14.5,29.8 20,29.8 C25.5,29.8 30,25.2 30,19" />
+    <!-- Vertical stem -->
+    <path
+        android:strokeColor="#0284C7"
+        android:strokeWidth="2.8"
+        android:strokeLineCap="round"
+        android:pathData="M20,29.8 V35" />
+    <!-- Base horizontal line -->
+    <path
+        android:strokeColor="#0284C7"
+        android:strokeWidth="2.8"
+        android:strokeLineCap="round"
+        android:pathData="M14,35 H26" />
+</vector>

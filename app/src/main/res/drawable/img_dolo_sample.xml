@@ -1,0 +1,38 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="280dp"
+    android:height="150dp"
+    android:viewportWidth="280"
+    android:viewportHeight="150">
+  <!-- Box Base -->
+  <path
+      android:fillColor="#F1F5F9"
+      android:pathData="M8,12 h264 a6,6 0 0 1 6,6 v116 a6,6 0 0 1 -6,6 h-264 a6,6 0 0 1 -6,-6 v-116 a6,6 0 0 1 6,-6 z" />
+  <path
+      android:strokeColor="#CBD5E1"
+      android:strokeWidth="1.5"
+      android:pathData="M8,12 h264 a6,6 0 0 1 6,6 v116 a6,6 0 0 1 -6,6 h-264 a6,6 0 0 1 -6,-6 v-116 a6,6 0 0 1 6,-6 z" />
+  <!-- Side Red Accent / Stripes -->
+  <path
+      android:fillColor="#E2E8F0"
+      android:pathData="M8,12 h45 v128 h-45 a6,6 0 0 1 -6,-6 v-116 a6,6 0 0 1 6,-6 z" />
+  <!-- Red Dolo Brand Banner / Box -->
+  <path
+      android:fillColor="#EF4444"
+      android:pathData="M65,65 h100 a4,4 0 0 1 4,4 v32 a4,4 0 0 1 -4,4 h-100 a4,4 0 0 1 -4,-4 v-32 a4,4 0 0 1 4,-4 z" />
+  <!-- Dolo-500 Text Crosses / Simulated typography -->
+  <path
+      android:fillColor="#FFFFFF"
+      android:pathData="M78,74 h10 v18 h-10 z M94,74 h8 v18 h-8 z M108,74 h8 v18 h-8 z M122,82 h10 v4 h-10 z M138,74 h18 v18 h-18 z" />
+  <!-- Rx line / Header text placeholder lines -->
+  <path
+      android:fillColor="#1E293B"
+      android:pathData="M65,30 h150 v8 h-150 z M65,44 h100 v6 h-100 z" />
+  <!-- Cipla branding bottom right -->
+  <path
+      android:fillColor="#0284C7"
+      android:pathData="M220,116 h40 v8 h-40 z" />
+  <!-- 10x15 tablets bottom left -->
+  <path
+      android:fillColor="#64748B"
+      android:pathData="M65,118 h50 v5 h-50 z" />
+</vector>

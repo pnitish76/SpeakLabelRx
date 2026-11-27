@@ -1,0 +1,18 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="20dp"
+    android:height="20dp"
+    android:viewportWidth="20"
+    android:viewportHeight="20">
+    <!-- Rounded Blue Square -->
+    <path
+        android:fillColor="#007AFF"
+        android:pathData="M5,1h10c2.2,0 4,1.8 4,4v10c0,2.2 -1.8,4 -4,4H5c-2.2,0 -4,-1.8 -4,-4V5c0,-2.2 1.8,-4 4,-4z" />
+    <!-- White Checkmark -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M5.5,10.5 L8.5,13.5 L14.5,7" />
+</vector>

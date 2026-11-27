@@ -1,0 +1,17 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+  <!-- Glowing Capsule Logo with + sign -->
+  <path
+      android:fillColor="#00BCD4"
+      android:pathData="M18,46 C10,38 10,26 18,18 C26,10 38,10 46,18 L32,32 Z" />
+  <path
+      android:fillColor="#1976D2"
+      android:pathData="M46,18 C54,26 54,38 46,46 C38,54 26,54 18,46 L32,32 Z" />
+  <!-- Center White Cross -->
+  <path
+      android:fillColor="#FFFFFF"
+      android:pathData="M30,22 H34 V30 H42 V34 H34 V42 H30 V34 H22 V30 H30 Z" />
+</vector>

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1062017907940",
+    "project_id": "speaklabelrx",
+    "storage_bucket": "speaklabelrx.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1062017907940:android:b6dd96df4c9cc518b380f1",
+        "android_client_info": {
+          "package_name": "com.marwadiuniversity.speaklabelrx1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD2TmExETitKZA9ntM-92LpwGixqE7KFsg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

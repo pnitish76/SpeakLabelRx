@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand Primary Colors -->
+    <color name="primary_blue">#1976D2</color>
+    <color name="primary_blue_dark">#0D47A1</color>
+    <color name="primary_blue_variant">#1565C0</color>
+    <color name="primary_blue_light">#E3F2FD</color>
+    <color name="primary_blue_pill">#2196F3</color>
+
+    <!-- Brand Cyan & Teal Accents -->
+    <color name="accent_cyan">#00BCD4</color>
+    <color name="accent_cyan_dark">#0097A7</color>
+    <color name="accent_cyan_light">#E0F7FA</color>
+    <color name="accent_teal">#00897B</color>
+
+    <!-- Home 4 Action Cards Backgrounds -->
+    <color name="card_blue_bg">#E1F5FE</color>
+    <color name="card_blue_stroke">#B3E5FC</color>
+    <color name="card_cyan_bg">#E0F7FA</color>
+    <color name="card_cyan_stroke">#B2EBF2</color>
+    <color name="card_mint_bg">#E8F5E9</color>
+    <color name="card_mint_stroke">#C8E6C9</color>
+    <color name="card_peach_bg">#FFF3E0</color>
+    <color name="card_peach_stroke">#FFE0B2</color>
+
+    <!-- Screen 2 Home Design System Palette -->
+    <color name="home_bg">#F9FBFC</color>
+    <color name="home_search_bg">#EDF7FD</color>
+    <color name="home_text_navy">#0F1E36</color>
+    <color name="home_text_subtitle">#587593</color>
+    <color name="home_mic_blue">#0284C7</color>
+
+    <!-- Surfaces & Neutrals -->
+    <color name="background_light">#F8FAFC</color>
+    <color name="surface_white">#FFFFFF</color>
+    <color name="card_stroke">#E2E8F0</color>
+    <color name="divider">#ECEFF1</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#475569</color>
+    <color name="text_muted">#94A3B8</color>
+    <color name="text_white">#FFFFFF</color>
+
+    <!-- Status & Alerts -->
+    <color name="success_green">#10B981</color>
+    <color name="success_green_dark">#059669</color>
+    <color name="success_green_bg">#ECFDF5</color>
+    <color name="warning_amber">#D97706</color>
+    <color name="warning_amber_bg">#FFFBEB</color>
+    <color name="warning_amber_border">#FDE68A</color>
+    <color name="danger_red">#EF4444</color>
+    <color name="danger_red_bg">#FEF2F2</color>
+
+    <!-- Scanner & Dark Mode UI -->
+    <color name="dark_viewfinder_bg">#1A1C20</color>
+    <color name="dark_overlay">#80000000</color>
+    <color name="lockscreen_bg_start">#0A192F</color>
+    <color name="lockscreen_bg_end">#020C1B</color>
+    <color name="lockscreen_card">#1E293B</color>
+
+    <!-- Standard -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

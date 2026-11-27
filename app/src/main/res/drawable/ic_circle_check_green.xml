@@ -1,0 +1,18 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="72dp"
+    android:height="72dp"
+    android:viewportWidth="72"
+    android:viewportHeight="72">
+    <!-- Mint Green Circle Background -->
+    <path
+        android:fillColor="#DCFCE7"
+        android:pathData="M36,36m-36,0a36,36 0 1,0 72,0a36,36 0 1,0 -72,0" />
+    <!-- Vibrant Green Checkmark -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#10B981"
+        android:strokeWidth="5.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M24,36.5 L32.5,45 L48,27.5" />
+</vector>

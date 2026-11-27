@@ -1,0 +1,22 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+  <path
+      android:fillColor="#E0F2FE"
+      android:pathData="M24,24m-24,0a24,24 0 1,0 48,0a24,24 0 1,0 -48,0" />
+  <path
+      android:fillColor="#1976D2"
+      android:pathData="M24,8a8,8 0 1,0 0,16a8,8 0 0,0 0,-16z" />
+  <path
+      android:fillColor="#0288D1"
+      android:pathData="M10,40c0,-7.73 6.27,-14 14,-14s14,6.27 14,14v2H10v-2z" />
+  <!-- Stethoscope / Cross detail -->
+  <path
+      android:fillColor="#FFFFFF"
+      android:pathData="M22,32h4v8h-4z" />
+  <path
+      android:fillColor="#FFFFFF"
+      android:pathData="M20,34h8v4h-8z" />
+</vector>

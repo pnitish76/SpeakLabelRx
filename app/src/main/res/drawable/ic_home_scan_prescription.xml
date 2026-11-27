@@ -1,0 +1,28 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="40dp"
+    android:height="40dp"
+    android:viewportWidth="40"
+    android:viewportHeight="40">
+    <!-- Document outline with dog-ear corner -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.8"
+        android:strokeLineJoin="round"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M11,5 H25 L33,13 V33 C33,34.66 31.66,36 30,36 H11 C9.34,36 8,34.66 8,33 V8 C8,6.34 9.34,5 11,5 Z" />
+    <!-- Dog-ear fold line -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.4"
+        android:strokeLineJoin="round"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M25,5 V13 H33" />
+    <!-- Horizontal prescription lines -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.4"
+        android:strokeLineCap="round"
+        android:pathData="M13,18 H23 M13,23 H28 M13,28 H28 M13,32 H23" />
+</vector>

@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#002F74">
+
+    <!-- 1. Full 3D Medical Scene Artwork -->
+    <ImageView
+        android:id="@+id/ivSplashBackground"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:contentDescription="SpeakLabel RX Splash Artwork"
+        android:scaleType="centerCrop"
+        android:src="@drawable/bg_splash_clean_artwork"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <!-- 2. Gentle Breathing Radial Glow for 3D Hero Podium -->
+    <View
+        android:id="@+id/viewPodiumGlow"
+        android:layout_width="250dp"
+        android:layout_height="250dp"
+        android:background="@drawable/bg_splash_hero_glow"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.29" />
+
+    <!-- 3. Floating 3D Emblem Layer -->
+    <ImageView
+        android:id="@+id/ivHeroEmblem"
+        android:layout_width="168dp"
+        android:layout_height="168dp"
+        android:contentDescription="3D SpeakLabel RX Emblem"
+        android:scaleType="fitCenter"
+        android:src="@drawable/img_splash_emblem_float"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.30" />
+
+    <!-- 4. Animated Progress Bar -->
+    <ProgressBar
+        android:id="@+id/progressBarLoading"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="172dp"
+        android:layout_height="9dp"
+        android:indeterminate="false"
+        android:max="100"
+        android:progress="0"
+        android:progressDrawable="@drawable/bg_splash_progress_track"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.765" />
+
+    <!-- 5. Subtitle Loading Text placed properly downwards -->
+    <TextView
+        android:id="@+id/tvLoadingStatus"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:fontFamily="sans-serif-medium"
+        android:letterSpacing="0.01"
+        android:text="Loading Your Health Assistant..."
+        android:textColor="#475569"
+        android:textSize="12sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/progressBarLoading" />
+
+    <!-- 5. Tap Anywhere to Skip -->
+    <View
+        android:id="@+id/viewTouchSkip"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@android:color/transparent"
+        android:clickable="true"
+        android:focusable="true" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,12 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="20dp"
+    android:height="20dp"
+    android:viewportWidth="20"
+    android:viewportHeight="20">
+    <!-- Rounded White/Gray Square with stroke -->
+    <path
+        android:fillColor="#F8FAFC"
+        android:strokeColor="#CBD5E1"
+        android:strokeWidth="1.5"
+        android:pathData="M5,1h10c2.2,0 4,1.8 4,4v10c0,2.2 -1.8,4 -4,4H5c-2.2,0 -4,-1.8 -4,-4V5c0,-2.2 1.8,-4 4,-4z" />
+</vector>
